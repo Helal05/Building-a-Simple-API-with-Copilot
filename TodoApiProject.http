@@ -1,0 +1,6 @@
+@TodoApiProject_HostAddress = http://localhost:5030
+
+GET {{TodoApiProject_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
