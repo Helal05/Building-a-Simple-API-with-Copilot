@@ -37,7 +37,7 @@ This project was developed with the assistance of **GitHub Copilot**. Copilot wa
 
 1.  **Clone the repository:**
     ```bash
-    git clone <repository-url>
+    git clone https://github.com/Helal05/Building-a-Simple-API-with-Copilot
     ```
 2.  **Navigate to the project directory:**
     ```bash
